@@ -49,4 +49,4 @@ The program generates an output file named **`outfile.txt`**, containing:
 [2] Wikimedia Foundation. (2024, December 16). *Simplified Instructional Computer*. Wikipedia. https://en.wikipedia.org/wiki/Simplified_Instructional_Computer
 
 ## Authors
-This project was collaboratively developed by Hannah G. Simon.
+This project was collaboratively developed by Hannah G. Simon and Avery.
